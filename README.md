@@ -2,7 +2,7 @@
 
 Code for the simulation study and the liver cirrhosis example in:
 
-> Kramer L, Twisk J, Bos LDJ, Heymans MW. *Causal time-to-event analysis with a longitudinal mediator measured only early in follow-up: additive hazards versus joint modeling.* 
+> Kramer L, Twisk J, Bos LDJ, Heymans MW. *Causal time-to-event analysis with a longitudinal mediator measured only early in follow-up: additive hazards versus joint modeling. [in prep]* 
 
 The paper compares two causal mediation approaches for a repeatedly measured mediator and a time-to-event outcome:
 
