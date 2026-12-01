@@ -43,14 +43,6 @@ The exact package versions used are written to `sessionInfo` files in `output/` 
 Rscript R/simulation.R
 ```
 
-Switches at the top of `R/simulation.R`:
-
-| Switch | Default | What it does |
-|---|---|---|
-| `RUN_NEG_CONTROL` | `TRUE` | Checks that dpasurv recovers the analytic additive-hazards truth (n = 4000, full window). Takes minutes. |
-| `RUN_SMOKE` | `TRUE` | Runs 2 replications end to end. Takes a few minutes. |
-| `RUN_FULL` | `FALSE` | Runs the full study: 3 shapes × 2 windows × 500 replications, n = 400, in parallel. Takes a few hours. |
-
 The calibration of the data-generating mechanisms is cached in `output/simulation/dgm_calibration.rds`. Delete that file, or change any setting, to recalibrate.
 
 The full run writes the following to `output/simulation/`:
